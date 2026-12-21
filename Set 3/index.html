@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Set 3</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Q1: Green Circle */
+        .circle {
+            height: 100px;
+            width: 100px;
+            background-color: green;
+            border-radius: 50%;
+            margin: 20px;
+        }
+
+        /* Q2: Navbar */
+        .navbar {
+            height: 60px;
+            background-color: #0f1111;
+            display: flex;
+            align-items: center;
+            padding: 0 16px;
+            justify-content: space-between;
+        }
+
+        .logo {
+            color: #f08804;
+            font-size: 25px;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 200px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .search-box input {
+            height: 30px;
+            padding: 5px;
+        }
+
+        .search-box button {
+            height: 30px;
+            padding: 0 12px;
+            background-color: #f08804;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2> Green Circle</h2>
+    <div class="circle"></div>
+
+    <h2> Navbar</h2>
+    <header class="navbar">
+        <a href="#" class="logo">amazon.in</a>
+
+        <nav class="nav-links">
+            <a href="#">Account</a>
+            <a href="#">My Cart</a>
+            <a href="#">Contact Us</a>
+        </nav>
+
+        <form class="search-box" onsubmit="return false;">
+            <input type="text" placeholder="Search Amazon.in">
+            <button type="submit">Search</button>
+        </form>
+    </header>
+
+</body>
+</html>

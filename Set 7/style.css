@@ -1,0 +1,44 @@
+
+.responsive-box {
+    box-sizing: border-box;
+    min-height: 200px;
+    width: 100%;
+    max-width: 300px;
+    background-color: blue;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 15px;
+}
+
+/* Below 300px */
+@media (max-width: 299px) {
+    .responsive-box {
+        background-color: green;
+    }
+}
+
+/* 300px to below 400px */
+@media (min-width: 300px) and (max-width: 399px) {
+    .responsive-box {
+        background-color: pink;
+    }
+}
+
+/* 400px to 600px */
+@media (min-width: 400px) and (max-width: 600px) {
+    .responsive-box {
+        background-color: red;
+    }
+}
+
+/* Above 600px */
+@media (min-width: 601px) {
+    .responsive-box {
+        background-color: blue;
+    }
+}
